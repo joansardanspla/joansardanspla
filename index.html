@@ -21,24 +21,39 @@
   letter-spacing: 0.02em;
   color: #222;
   margin: 0;
-
   min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
 }
+ 
+ .js-link {
+  display: block;
+  line-height: 3;
+  color: #222;
+  text-decoration: none;
+  transition: opacity 0.25s ease;
+}
 
-  
-    .js-link {
-      display: block;
-      line-height: 3;  
-      color: #222;
-    }
+.js-link:hover {
+  opacity: 0.5;
+}
+
+.js-link:active {
+  opacity: 0.35;
+}
+
+.js-link:focus-visible {
+  outline: 2px solid #888;
+  outline-offset: 5px;
+}    
     
   </style>
-  
+
 </head>
 
+
+  
 <body>
  
     <nav>
